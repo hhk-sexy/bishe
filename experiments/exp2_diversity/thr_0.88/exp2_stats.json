@@ -1,0 +1,29 @@
+{
+  "dedup": {
+    "n_before": 20000,
+    "n_after_exact": 20000,
+    "exact_dup_cnt": 0,
+    "exact_dup_rate": 0.0,
+    "n_before_near": 20000,
+    "n_after_near": 5276,
+    "near_dup_cnt": 14724,
+    "near_dup_rate": 0.7362,
+    "threshold": 0.88,
+    "n_before_total": 20000,
+    "n_after_total": 5276,
+    "unique_ratio": 0.2638,
+    "max_near_dedup": 20000
+  },
+  "diversity": {
+    "distinct1_before": 0.00018605976289487442,
+    "distinct2_before": 0.017788968043193076,
+    "distinct1_after": 0.0006174514282942816,
+    "distinct2_after": 0.044081259162197746
+  },
+  "paths": {
+    "input_syn": "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/data/synthetic_data_D0.jsonl",
+    "output_dedup": "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/experiments/exp2_diversity/thr_0.88/synthetic_d0_dedup.jsonl"
+  },
+  "device": "cpu-multiprocess",
+  "embedding_model": "BAAI/bge-large-zh-v1.5"
+}

@@ -1,0 +1,10 @@
+flowchart LR
+    A[Illegal Fundraising<br/>Public Opinion Text] --> B
+
+    B[Direct Risk Unit Predictor<br/>(LLM-based)] --> C
+
+    C[Structured Risk Units<br/>Label + Evidence<br/>Semantic Slots] --> D
+
+    D[Reward Modeling<br/>• Label Consistency<br/>• Evidence Adequacy<br/>• Stability<br/>• Format Constraint] --> E
+
+    E[GRPO Optimization] --> B

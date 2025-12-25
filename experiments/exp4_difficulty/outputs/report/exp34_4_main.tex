@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+  \centering
+  \caption{难度增强有效性（LLM Judge 难度评分统计）}
+  \label{tab:exp34_4_main}
+  \begin{tabular}{lccccc}
+    \toprule
+    指标 & D0 & D1 & D2 & D3 & 备注 \\
+    \midrule
+    平均得分 $\mu$ & 1.524 & 2.522 & 3.560 & 4.577 & 1--5 分，越高越难 \\
+    标准差 $\sigma$ & 0.499 & 0.518 & 0.515 & 0.537 & 分布离散程度 \\
+    \midrule
+    单调性通过率 & \multicolumn{4}{c}{0.976} & $score(D0)\le score(D1)\le score(D2)\le score(D3)$ \\
+    平均难度增量 & \multicolumn{4}{c}{3.053} & $\mu(D3)-\mu(D0)$ \\
+    样本量 & \multicolumn{4}{c}{4995} & 统计样本数 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

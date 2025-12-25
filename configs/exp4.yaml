@@ -1,0 +1,25 @@
+paths:
+  d0_jsonl: "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/experiments/exp2_diversity/thr_0.88/synthetic_d0_dedup.jsonl"
+  label_schema_csv: "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/data/label_schema.csv"
+
+  out_dir: "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/experiments/exp4_difficulty"
+  prompt_rewrite: "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/prompts/difficulty_rewrite.txt"
+  prompt_judge: "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/prompts/difficulty_judge.txt"
+
+generation:
+  # 生成 D1/D2/D3 的规模：建议先抽样 3000~8000 做 exp4
+  sample_size: 5000
+  seed: 42
+  levels: ["D1", "D2", "D3"]
+
+llm:
+  provider: "deepseek"   # deepseek | openai
+  model: "deepseek-chat"
+  temperature: 1.5
+  max_retries: 3
+  min_interval_sec: 0.01
+
+judge:
+  # 难度判分抽样数量（同一条的 D0~D3 四联）
+  sample_size: 5000
+  temperature: 0.0

@@ -1,0 +1,20 @@
+{
+  "dedup": {
+    "exact_dup_cnt": 0,
+    "exact_dup_rate": 0.0,
+    "n_after_exact": 20000,
+    "near_dup_cnt": 6688,
+    "near_dup_rate": 0.3344,
+    "n_after_near": 13312,
+    "n_before_total": 20000,
+    "n_after_total": 13312,
+    "unique_ratio": 0.6656,
+    "max_near_dedup": 20000
+  },
+  "diversity": {
+    "distinct1_before": 0.00018611632338261258,
+    "distinct2_before": 0.017789351312380804,
+    "distinct1_after": 0.00027139325635541436,
+    "distinct2_after": 0.023985048334337775
+  }
+}

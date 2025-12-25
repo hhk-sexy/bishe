@@ -1,0 +1,52 @@
+\begin{table}[H]
+\centering
+\caption{生成数据一致性与质量统计汇总}
+\label{tab:exp34_3_consistency_main}
+\begin{tabular}{lcc}
+\toprule
+指标项 & 符号/说明 & 数值 \\
+\midrule
+真实数据样本数 & $|\mathcal{D}_{real}|$ & 778 \\
+生成数据样本数 & $|\mathcal{D}_{syn}|$ & 20000 \\
+三级指标总数 & $|\mathcal{L}_3|$ & 145 \\
+真实覆盖率 & $|\mathrm{cov}(\mathcal{D}_{real})|/|\mathcal{L}_3|$ & 0.43 \\
+生成覆盖率 & $|\mathrm{cov}(\mathcal{D}_{syn})|/|\mathcal{L}_3|$ & 1.00 \\
+标签冲突率（弱判别） & LCR & 0.1217 \\
+自一致性（代理）均值 & $\overline{J}$ & 0.8338 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{生成数据关键槽位覆盖与一致性统计}
+\label{tab:exp34_3_slot_stats}
+\begin{tabular}{lcc}
+\toprule
+槽位类型 & 抽取成功率（Coverage） & 一致性比率（Consistency） \\
+\midrule
+entity & 98.81\% & 10.61\% \\
+yields & 89.27\% & 98.00\% \\
+money & 77.77\% & 100.00\% \\
+urgency & 5.64\% & 100.00\% \\
+fund_behavior & 76.23\% & 100.00\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{生成数据人工抽检错误类型统计（模板）}
+\label{tab:exp34_3_human_audit}
+\begin{tabular}{lc}
+\toprule
+错误类型 & 比例（\%） \\
+\midrule
+风险边界模糊 & [待补充] \\
+证据不足（文本未体现标签语义） & [待补充] \\
+标签冲突（多标签互相矛盾） & [待补充] \\
+主体混乱（多主体拼接/指代混乱） & [待补充] \\
+其他 & [待补充] \\
+\bottomrule
+\end{tabular}
+\end{table}

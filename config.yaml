@@ -1,0 +1,31 @@
+paths:
+  real_jsonl: data/real_data.jsonl
+  label_schema_csv: data/label_schema.csv
+  output_jsonl: data/synthetic_data_new400.jsonl
+  prompt_generate: prompts/generate_multilabel.txt
+  style_pool_json: data/style_profiles.jsonl
+
+generation:
+  total_target: 20000          # 你说要2万
+  tail_head_ratio: [0.8, 0.2]  # Tail:Head = 8:2
+  max_labels_per_sample: 4
+  default_label_count_dist:    # 如果真实数据算不出来就用这个兜底
+    1: 0.5
+    2: 0.3
+    3: 0.15
+    4: 0.05
+
+style:
+  length_range: [220, 300]
+
+deepseek:
+  model: deepseek-chat
+  api_key: sk-943965b4f3af45e7bef222a00d0380a1
+  temperature: 1.5
+  timeout_sec: 60
+  max_retries: 5
+  min_interval_sec: 0.       # 简单限速，避免打爆
+  base_url: https://api.deepseek.com/chat/completions
+  async_workers: 40               # worker 数
+  max_concurrent: 400              # 同时在飞请求数（最重要）
+

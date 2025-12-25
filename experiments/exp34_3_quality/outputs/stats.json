@@ -1,0 +1,42 @@
+{
+  "data_paths": {
+    "real_jsonl": "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/data/real_data.jsonl",
+    "syn_jsonl": "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/data/synthetic_data_D0.jsonl",
+    "label_schema_csv": "/home/honghk/honghk_nfs_data/Risk_Finance/data_generation/data/label_schema.csv"
+  },
+  "sizes": {
+    "real_samples": 778,
+    "syn_samples": 20000,
+    "total_l3": 145
+  },
+  "coverage": {
+    "real_covered_l3": 63,
+    "syn_covered_l3": 145,
+    "real_coverage": 0.43448275862068964,
+    "syn_coverage": 1.0
+  },
+  "label_semantic_consistency": {
+    "label_conflict_rate": 0.1217,
+    "conflict_samples": 2434
+  },
+  "slot": {
+    "slot_coverage": {
+      "entity": 0.98815,
+      "yields": 0.89265,
+      "money": 0.77765,
+      "urgency": 0.0564,
+      "fund_behavior": 0.76235
+    },
+    "slot_consistency": {
+      "entity": 0.10610737236249557,
+      "yields": 0.9800033607797008,
+      "money": 1.0,
+      "urgency": 1.0,
+      "fund_behavior": 1.0
+    }
+  },
+  "self_consistency_proxy": {
+    "k": 3,
+    "jaccard_mean": 0.8337777777777208
+  }
+}

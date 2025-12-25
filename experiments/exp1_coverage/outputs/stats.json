@@ -1,0 +1,17 @@
+{
+  "real_coverage": {
+    "total_labels": 145,
+    "covered_labels": 63,
+    "coverage": 0.43448275862068964
+  },
+  "gen_coverage": {
+    "total_labels": 145,
+    "covered_labels": 145,
+    "coverage": 1.0
+  },
+  "tail_coverage": {
+    "tail_total": 18,
+    "tail_covered": 18,
+    "tail_coverage": 1.0
+  }
+}
